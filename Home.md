@@ -37,4 +37,4 @@ pio device monitor -b 115200
 python -m http.server 8765 --directory tools
 ```
 
-访问 http://localhost:8765/ui_preview.html，用屏下的 EC11 旋钮像真机一样操作。
+访问 `http://localhost:8765/ui_preview.html` ，用屏下的 EC11 旋钮像真机一样操作。
